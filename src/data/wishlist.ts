@@ -37,6 +37,15 @@ export interface WishlistItem {
  */
 export const wishlist: WishlistItem[] = [
   {
+    id: 'deafheaven-lonely-people-with-power-vinyl',
+    name: 'Deafheaven - Lonely People With Power (Vinyl)',
+    url: 'https://www.target.com/p/-/-/A-1001888815',
+    price: '$30.87',
+    note: '2xLP, Roadrunner Records, released March 28, 2025. Follow-up to Infinite Granite.',
+    addedAt: '2026-12-08',
+    image: '/images/wishlist/deafheaven-lonely-people-with-power.jpg',
+  },
+  {
     id: 'manon-sills-gedda-rudel-abc-1974',
     name: "Massenet's Manon, Beverly Sills (Manon), Nicolai Gedda (Des Grieux), with Gerard Souzay, Gabriel Bacquier, New Philharmonia Orchestra / Julius Rudel (4xLP stereo box set, ABC Records ABC/ATS-20007/4, US 1974)",
     url: 'https://www.discogs.com/shop/item/2681747277',
