@@ -41,7 +41,7 @@ export const wishlist: WishlistItem[] = [
     name: "Arc'teryx Atom SL Hoody (Men's)",
     url: 'https://arcteryx.com/us/en/shop/mens/atom-sl-hoody-9560?colour=6919',
     price: '$280',
-    note: 'Dark Jade',
+    note: 'Dark Jade only',
     addedAt: '2026-12-23',
     image: '/images/wishlist/atom-sl-dark-jade.jpg',
   },
