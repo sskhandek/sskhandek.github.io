@@ -29,32 +29,21 @@ import { wishlist } from '../../data/wishlist';
             <ul class="wishlist">
                 {wishlist.map((item) => (
                     <li class="wish-card">
-                        {item.image && (
-                            <a href={item.url} target="_blank" rel="noopener noreferrer">
+                        <a class="wish-link" href={item.url} target="_blank" rel="noopener noreferrer">
+                            {item.image && (
                                 <img
                                     class="wish-image"
                                     src={item.image}
-                                    alt={item.name}
+                                    alt=""
                                     loading="lazy"
                                 />
-                            </a>
-                        )}
-                        <div class="wish-top">
-                            <h2>
-                                <a href={item.url} target="_blank" rel="noopener noreferrer">
-                                    {item.name}
-                                </a>
-                            </h2>
-                            {item.price && <span class="wish-price">{item.price}</span>}
-                        </div>
-                        {item.note && <p class="wish-note">{item.note}</p>}
-                        <a
-                            class="wish-link"
-                            href={item.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            View item →
+                            )}
+                            <h2>{item.name}</h2>
+                            {item.note && <p class="wish-note">{item.note}</p>}
+                            <div class="wish-actions">
+                                {item.price && <span class="wish-price">{item.price}</span>}
+                                <span class="wish-view">View item →</span>
+                            </div>
                         </a>
                     </li>
                 ))}
