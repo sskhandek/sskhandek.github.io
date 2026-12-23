@@ -37,6 +37,15 @@ export interface WishlistItem {
  */
 export const wishlist: WishlistItem[] = [
   {
+    id: 'garmin-hrm-600',
+    name: 'Garmin HRM 600 Heart Rate Monitor',
+    url: 'https://www.rei.com/product/C01128/garmin-hrm-600-heart-rate-monitor',
+    price: '$170',
+    note: 'Rechargeable chest strap for my Forerunner 970.',
+    addedAt: '2026-12-23',
+    image: '/images/wishlist/garmin-hrm-600.jpg',
+  },
+  {
     id: 'arcteryx-atom-sl-hoody-dark-jade',
     name: "Arc'teryx Atom SL Hoody (Men's)",
     url: 'https://arcteryx.com/us/en/shop/mens/atom-sl-hoody-9560?colour=6919',
