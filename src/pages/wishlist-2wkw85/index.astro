@@ -1,6 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { wishlist } from '../../data/wishlist';
+import { received, wishlist } from '../../data/wishlist';
 
 // Unlisted wishlist: not linked from anywhere on the site,
 // excluded from search engines via noindex. Share the URL directly.
@@ -48,6 +48,13 @@ import { wishlist } from '../../data/wishlist';
                     </li>
                 ))}
             </ul>
+        </section>
+    )}
+
+    {received.length > 0 && (
+        <section class="wishlist-received">
+            <h2>Received</h2>
+            {received.map((name) => <p><s>{name}</s></p>)}
         </section>
     )}
 

@@ -403,6 +403,16 @@ main:has(> .wishlist-header) {
     color: var(--text-muted);
 }
 
+.wishlist-received {
+    margin-top: 2rem;
+    color: var(--text-muted);
+}
+
+.wishlist-received h2 {
+    margin-bottom: 0.25rem;
+    font-size: 1.15rem;
+}
+
 .wishlist-footer {
     margin-top: 3rem;
     padding-top: 2rem;

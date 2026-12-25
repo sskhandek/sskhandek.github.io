@@ -72,14 +72,6 @@ export const wishlist: WishlistItem[] = [
     image: '/images/wishlist/valkyries-hat.jpg',
   },
   {
-    id: 'olympus-xa2',
-    name: 'Olympus XA2 film camera',
-    url: 'https://brooklynfilmcamera.com/collections/cameras/products/olympus-xa2',
-    price: '$340',
-    note: "Heather's pick for a starter film camera. Bench-tested; optional A11 flash $90.",
-    image: '/images/wishlist/xa2.jpg',
-  },
-  {
     id: 'bose-wired-anc-earbuds',
     name: 'Bose wired ANC earbuds',
     url: 'https://www.bose.com/p/earbuds/bose-noise-cancelling-wired-earbuds/NCWEARB-HEADPHONEIN.html',
@@ -111,3 +103,5 @@ export const wishlist: WishlistItem[] = [
     image: '/images/wishlist/matic.webp',
   },
 ];
+
+export const received = ['Olympus XA2 film camera'];
