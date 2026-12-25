@@ -292,13 +292,9 @@ main:has(> .wishlist-header) {
 
 .wish-card {
     margin: 0;
-}
-
-.wish-link {
     --inset: 1rem;
     display: flex;
     flex-direction: column;
-    height: 100%;
     padding-bottom: var(--inset);
     background: #fffdf9;
     border: 1px solid #e3ded4;
@@ -310,7 +306,18 @@ main:has(> .wishlist-header) {
     transition: border-color 0.2s ease;
 }
 
-.wish-link:is(:hover, :focus-visible) {
+.wish-link {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.wish-link:hover { color: var(--text); }
+.wish-link:focus-visible { outline-offset: -2px; }
+
+.wish-card:has(.wish-link:is(:hover, :focus-visible)) {
     border-color: var(--accent);
 }
 
@@ -374,7 +381,7 @@ main:has(> .wishlist-header) {
 }
 
 @media (min-width: 360px) and (max-width: 600px) {
-    .wish-link {
+    .wish-card {
         --inset: 0.75rem;
     }
 
@@ -420,4 +427,82 @@ main:has(> .wishlist-header) {
     text-align: center;
     color: var(--text-muted);
     font-size: 0.95rem;
+}
+
+.wish-claim, .claim-controls button, #claim-unavailable button {
+    font: 500 0.9rem var(--font-sans);
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    color: var(--accent-hover);
+    min-height: 44px;
+    padding: 0.45rem 0.75rem;
+    cursor: pointer;
+}
+
+.wish-claim {
+    margin: 0.85rem var(--inset) 0;
+}
+
+.wish-claim:enabled:hover, #claim-submit {
+    background: var(--accent-hover);
+    color: white;
+    border-color: var(--accent-hover);
+}
+
+.wish-claim:disabled, #claim-submit:disabled {
+    background: var(--bg-subtle);
+    color: var(--text-muted);
+    border-color: transparent;
+    cursor: default;
+}
+
+#claim-dialog {
+    background: #fffdf9;
+    color: var(--text);
+    width: min(24rem, 94vw);
+    margin: auto;
+    padding: clamp(1rem, 5vw, 1.75rem);
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+#claim-dialog::backdrop { background: rgb(35 29 21 / 48%); }
+#claim-dialog h2 { font-size: 1.4rem; margin-bottom: 0.35rem; }
+#claim-product { text-wrap: pretty; }
+#claim-fields label { font-weight: 500; }
+
+#claim-email {
+    width: 100%;
+    margin-block: 0.35rem 0.6rem;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #93897d;
+    font: inherit;
+    color: inherit;
+    accent-color: var(--accent-hover);
+}
+
+#claim-note {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+#claim-message:not(:empty) { margin: 1rem 0; }
+
+.claim-controls {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+
+#claim-close { color: var(--text-muted); border-color: transparent; }
+#claim-submit:enabled:hover { background: #89393b; }
+#claim-dialog :focus-visible, .wish-claim:focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
 }

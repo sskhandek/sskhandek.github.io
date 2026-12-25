@@ -15,8 +15,8 @@ import { received, wishlist } from '../../data/wishlist';
     <header class="wishlist-header">
         <h1>Sujay's Wishlist</h1>
         <p>
-            A running list of things I'd love — if you're wondering what to get me,
-            start here. Newest ideas are at the top.
+            A running list of things I’d love, newest first. Getting me something?
+            Claim it so others know it’s taken.
         </p>
     </header>
 
@@ -26,6 +26,10 @@ import { received, wishlist } from '../../data/wishlist';
         </section>
     ) : (
         <section aria-label="Wishlist items">
+            <p id="claim-unavailable" hidden role="status">
+                Can’t check which gifts are taken. <button type="button">Try again</button>
+            </p>
+            <noscript>Turn on JavaScript to check availability and claim a gift.</noscript>
             <ul class="wishlist">
                 {wishlist.map((item) => (
                     <li class="wish-card">
@@ -45,11 +49,36 @@ import { received, wishlist } from '../../data/wishlist';
                                 <span class="wish-view">View item →</span>
                             </div>
                         </a>
+                        <button type="button" class="wish-claim" data-id={item.id} data-name={item.name}
+                            aria-haspopup="dialog" disabled>Checking…</button>
                     </li>
                 ))}
             </ul>
         </section>
     )}
+
+    <dialog id="claim-dialog" aria-labelledby="claim-title" aria-describedby="claim-note">
+        <form id="claim-form" method="dialog">
+            <h2 id="claim-title">Claim this gift</h2>
+            <p id="claim-product"></p>
+            <div id="claim-fields">
+                <label for="claim-email">Your email</label>
+                <input id="claim-email" type="email" autocomplete="email" autofocus
+                    maxlength="254" required pattern=".+@.+[.].+" aria-describedby="claim-note" />
+                <label hidden>Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+                <p id="claim-note">
+                    I’ll save your email privately so I can check it against my contacts.
+                    Other visitors will only see “Claimed.” No email will be sent.
+                </p>
+            </div>
+            <p id="claim-message" role="status"></p>
+            <div class="claim-controls">
+                <button type="button" id="claim-close">Cancel</button>
+                <button type="submit" id="claim-submit">Confirm claim</button>
+            </div>
+        </form>
+    </dialog>
+    <script src="../../scripts/wishlist-claims.ts"></script>
 
     {received.length > 0 && (
         <section class="wishlist-received">
