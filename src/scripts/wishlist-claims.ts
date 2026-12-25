@@ -78,8 +78,8 @@ form.addEventListener('submit', async event => {
             ++refreshNumber;
             setStatus(selected, 'Claimed');
             message.textContent = response.status === 409
-                ? 'Someone already claimed this gift. Please choose another one.'
-                : 'Thank you! You’ve claimed this gift. You can use the product link to buy it.';
+                ? 'Someone already claimed this gift.'
+                : 'Gift claimed.';
         } else {
             throw new Error();
         }

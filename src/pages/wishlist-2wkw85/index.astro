@@ -9,20 +9,16 @@ import { received, wishlist } from '../../data/wishlist';
 <Layout
     path="/wishlist-2wkw85/"
     title="Sujay's Wishlist"
-    description="A running list of things Sujay would love to receive."
+    description="Sujay's wishlist"
     noindex
 >
     <header class="wishlist-header">
         <h1>Sujay's Wishlist</h1>
-        <p>
-            A running list of things I’d love, newest first. Getting me something?
-            Claim it so others know it’s taken.
-        </p>
     </header>
 
     {wishlist.length === 0 ? (
         <section class="wishlist-empty">
-            <p>Nothing here yet — check back soon.</p>
+            <p>No items available.</p>
         </section>
     ) : (
         <section aria-label="Wishlist items">
@@ -66,10 +62,7 @@ import { received, wishlist } from '../../data/wishlist';
                 <input id="claim-email" type="email" autocomplete="email" autofocus
                     maxlength="254" required pattern=".+@.+[.].+" aria-describedby="claim-note" />
                 <label hidden>Website<input name="website" tabindex="-1" autocomplete="off" /></label>
-                <p id="claim-note">
-                    I’ll save your email privately so I can check it against my contacts.
-                    Other visitors will only see “Claimed.” No email will be sent.
-                </p>
+                <p id="claim-note">Your email is stored privately for verification.</p>
             </div>
             <p id="claim-message" role="status"></p>
             <div class="claim-controls">
@@ -86,8 +79,4 @@ import { received, wishlist } from '../../data/wishlist';
             {received.map((name) => <p><s>{name}</s></p>)}
         </section>
     )}
-
-    <footer class="wishlist-footer">
-        <p>Know me well enough to go off-list? Even better.</p>
-    </footer>
 </Layout>

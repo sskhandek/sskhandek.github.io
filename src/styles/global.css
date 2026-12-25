@@ -274,13 +274,6 @@ main:has(> .wishlist-header) {
     margin-top: 0;
 }
 
-.wishlist-header p {
-    margin-top: 0.5rem;
-    font-size: 0.95rem;
-    line-height: 1.55;
-    text-wrap: pretty;
-}
-
 .wishlist {
     list-style: none;
     padding: 0;
@@ -418,15 +411,6 @@ main:has(> .wishlist-header) {
 .wishlist-received h2 {
     margin-bottom: 0.25rem;
     font-size: 1.15rem;
-}
-
-.wishlist-footer {
-    margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid #d5d0c8;
-    text-align: center;
-    color: var(--text-muted);
-    font-size: 0.95rem;
 }
 
 .wish-claim, .claim-controls button, #claim-unavailable button {
