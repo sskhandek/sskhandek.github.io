@@ -37,6 +37,14 @@ export interface WishlistItem {
  */
 export const wishlist: WishlistItem[] = [
   {
+    id: 'beats-360',
+    name: 'Beats 360 Over-Ear Headphones',
+    url: 'https://www.beatsbydre.com/headphones/beats-360',
+    price: '$250 on sale',
+    note: 'I tried these on in the store and found them really comfortable.',
+    addedAt: '2026-12-29',
+  },
+  {
     id: 'garmin-hrm-600',
     name: 'Garmin HRM 600 Heart Rate Monitor',
     url: 'https://www.rei.com/product/C01128/garmin-hrm-600-heart-rate-monitor',
