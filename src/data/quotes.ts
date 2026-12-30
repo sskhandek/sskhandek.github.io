@@ -18,6 +18,12 @@ export interface Quote {
  */
 export const quotes: Quote[] = [
   {
+    id: 'home-alone-2-heart-broken',
+    text: "I'm just afraid if I do trust someone, I'll get my heart broken.",
+    source: 'Home Alone 2: Lost in New York',
+    image: '/images/quotes/home-alone-2-pigeon-lady.jpg',
+  },
+  {
     id: 'lion-king-great-kings',
     text: 'Look at the stars. The great kings of the past look down on us from those stars.',
     source: 'The Lion King',
