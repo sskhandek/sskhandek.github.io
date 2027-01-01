@@ -18,6 +18,11 @@ export interface Quote {
  */
 export const quotes: Quote[] = [
   {
+    id: 'west-wing-man-in-a-hole',
+    text: '“So this guy walks down a street, then he falls in a hole. The walls are so steep that he can’t get out. A doctor passes by and the guy shouts up, ‘Hey you, can you help me out?’ The doctor writes a prescription, throws it down the hole and moves on. Then a priest comes along, and the guy shouts up, ‘Father, I’m in this hole. Can you help me out?’ Then the priest writes out a prayer, throws it down in the hole and moves on. And then a friend walks by. ‘Hey Joe, it’s me, can you help me out?’ And the friend jumps down in the hole. The guy says, ‘Are you stupid? Now we’re both down here…’ The friend says, ‘Yeah, I’ve been down here before and I know the way out.’ As long as I’ve got a job, you’ve got a job, you understand?”',
+    source: 'The West Wing',
+  },
+  {
     id: 'lion-king-great-kings',
     text: 'Look at the stars. The great kings of the past look down on us from those stars.',
     source: 'The Lion King',
