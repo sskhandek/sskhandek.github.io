@@ -41,18 +41,12 @@ import { quotes } from '../data/quotes';
             {quotes.map((quote, index) => (
                 <li class="quote" style={`--i: ${index}`}>
                     <figure>
-                        {quote.image ? (
-                            <img
-                                src={quote.image}
-                                alt={`“${quote.text}” — ${quote.source}`}
-                                loading="lazy"
-                                decoding="async"
-                            />
-                        ) : (
-                            <blockquote>
-                                <p>{quote.text}</p>
-                            </blockquote>
-                        )}
+                        <img
+                            src={quote.image}
+                            alt={`“${quote.text}” — ${quote.source}`}
+                            loading="lazy"
+                            decoding="async"
+                        />
                         <figcaption>{quote.source}</figcaption>
                     </figure>
                 </li>

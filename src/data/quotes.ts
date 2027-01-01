@@ -1,26 +1,24 @@
 export interface Quote {
   /** Stable id used for keys */
   id: string;
-  /** The quote text (shown typographically, or used as image alt text) */
+  /** Accessible transcript for the subtitled image */
   text: string;
   /** Film / source attribution */
   source: string;
-  /**
-   * Optional screenshot under /public, e.g. /images/quotes/life-of-pi.jpg.
-   * When present, the image is shown instead of the typographic quote.
-   */
-  image?: string;
+  /** Full subtitled image under /public/images/quotes/ */
+  image: string;
 }
 
 
 /**
- * Newest first. Optional images live in public/images/quotes/.
+ * Newest first. Images live in public/images/quotes/.
  */
 export const quotes: Quote[] = [
   {
-    id: 'west-wing-man-in-a-hole',
-    text: '“So this guy walks down a street, then he falls in a hole. The walls are so steep that he can’t get out. A doctor passes by and the guy shouts up, ‘Hey you, can you help me out?’ The doctor writes a prescription, throws it down the hole and moves on. Then a priest comes along, and the guy shouts up, ‘Father, I’m in this hole. Can you help me out?’ Then the priest writes out a prayer, throws it down in the hole and moves on. And then a friend walks by. ‘Hey Joe, it’s me, can you help me out?’ And the friend jumps down in the hole. The guy says, ‘Are you stupid? Now we’re both down here…’ The friend says, ‘Yeah, I’ve been down here before and I know the way out.’ As long as I’ve got a job, you’ve got a job, you understand?”',
-    source: 'The West Wing',
+    id: 'home-alone-2-heart-broken',
+    text: "I'm just afraid if I do trust someone, I'll get my heart broken.",
+    source: 'Home Alone 2: Lost in New York',
+    image: '/images/quotes/home-alone-2-pigeon-lady.jpg',
   },
   {
     id: 'lion-king-great-kings',
